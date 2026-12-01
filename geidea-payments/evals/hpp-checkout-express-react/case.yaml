@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: hpp-checkout-express-react
+expected_outcome: |
+  Server creates a Geidea session with a correctly ordered HMAC signature against the Egypt host; frontend loads the Egypt checkout script and only receives the sessionId; payment is not marked successful from the browser.

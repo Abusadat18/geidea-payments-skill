@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: webhook-handler-verification
+expected_outcome: |
+  Handler verifies the Geidea callback signature in constant time, checks amount/currency/reference against the stored order and success codes, and updates idempotently.
